@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #0a0a0a;
+  color: #ededed;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(198,255,90,0.12), transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, rgba(255,110,199,0.10), transparent 60%),
+    #0a0a0a;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-3 font-semibold transition-colors;
+}
+.btn-primary { @apply bg-accent text-black hover:bg-[#d8ff86]; }
+.btn-ghost { @apply bg-white/10 text-ink hover:bg-white/20; }
+.card { @apply rounded-2xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur; }
+
+.mapboxgl-canvas { outline: none; }
+.mapboxgl-ctrl-logo, .mapboxgl-ctrl-attrib-inner { filter: invert(1) hue-rotate(180deg) brightness(1.2); }
